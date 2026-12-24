@@ -25,6 +25,8 @@ Chat with language models, give them a voice, and let them use tools — all on-
 [![Open issues](https://img.shields.io/github/issues/a-ghorbani/pocketpal-ai)](https://github.com/a-ghorbani/pocketpal-ai/issues)
 [![Sponsor](https://img.shields.io/github/sponsors/a-ghorbani?logo=githubsponsors)](https://github.com/sponsors/a-ghorbani)
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://gist.github.com/DissidentAI/13586888094ffe224583055533c2e876) · [@DissidentAI](https://github.com/DissidentAI)
+
 </div>
 
 ---
